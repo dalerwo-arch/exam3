@@ -14,6 +14,8 @@
     --text-2xl--line-height: calc(2 / 1.5);
     --text-3xl: 1.875rem;
     --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
     --text-5xl: 3rem;
     --text-5xl--line-height: 1;
     --text-7xl: 4.5rem;
@@ -178,6 +180,12 @@
   .mt-\[63px\] {
     margin-top: 63px;
   }
+  .mt-\[112px\] {
+    margin-top: 112px;
+  }
+  .mb-\[112px\] {
+    margin-bottom: 112px;
+  }
   .flex {
     display: flex;
   }
@@ -202,6 +210,9 @@
   .h-\[52px\] {
     height: 52px;
   }
+  .h-\[72px\] {
+    height: 72px;
+  }
   .w-\[12p\] {
     width: 12p;
   }
@@ -219,6 +230,9 @@
   }
   .w-\[40\%\] {
     width: 40%;
+  }
+  .w-\[72px\] {
+    width: 72px;
   }
   .w-\[80\%\] {
     width: 80%;
@@ -271,6 +285,9 @@
   .gap-2 {
     gap: calc(var(--spacing) * 2);
   }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
@@ -286,8 +303,23 @@
   .rounded-\[10px\] {
     border-radius: 10px;
   }
+  .rounded-\[11px\] {
+    border-radius: 11px;
+  }
+  .rounded-\[13px\] {
+    border-radius: 13px;
+  }
   .rounded-\[37px\] {
     border-radius: 37px;
+  }
+  .rounded-tl-\[10px\] {
+    border-top-left-radius: 10px;
+  }
+  .rounded-tr {
+    border-top-right-radius: 0.25rem;
+  }
+  .rounded-tr-\[10px\] {
+    border-top-right-radius: 10px;
   }
   .border {
     border-style: var(--tw-border-style);
@@ -300,6 +332,12 @@
   .border-none {
     --tw-border-style: none;
     border-style: none;
+  }
+  .border-\[\#A9D6FF\] {
+    border-color: #A9D6FF;
+  }
+  .bg-\[\#8EC2F2\] {
+    background-color: #8EC2F2;
   }
   .bg-\[\#23A6F0\] {
     background-color: #23A6F0;
@@ -336,6 +374,10 @@
     font-size: var(--text-3xl);
     line-height: var(--tw-leading, var(--text-3xl--line-height));
   }
+  .text-4xl {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
   .text-5xl {
     font-size: var(--text-5xl);
     line-height: var(--tw-leading, var(--text-5xl--line-height));
@@ -347,6 +389,9 @@
   .font-black {
     --tw-font-weight: var(--font-weight-black);
     font-weight: var(--font-weight-black);
+  }
+  .text-\[\#23A6F0\] {
+    color: #23A6F0;
   }
   .text-black {
     color: var(--color-black);
