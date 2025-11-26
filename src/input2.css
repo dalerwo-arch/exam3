@@ -2,7 +2,30 @@
     background-image: url(./background.png);
     background-repeat: no-repeat;
     background-size: cover;
+    background-attachment: fixed;
     width: 100%;
     height: auto;
     padding-bottom: 50px;
+}
+
+@media(max-width:400px) {
+    .w {
+        background-image: url(background\ \(1\).png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        width: 100%;
+        height: auto;
+        padding-bottom: 50px;
+    }
+}
+
+
+button:hover {
+    background-color: red;
+    color: white;
+}
+
+button:active {
+    background-color: black;
+    color: white;
 }
