@@ -174,8 +174,32 @@
   }
 }
 @layer utilities {
+  .order-2 {
+    order: 2;
+  }
   .m-auto {
     margin: auto;
+  }
+  .mt-\[-0px\] {
+    margin-top: -0px;
+  }
+  .mt-\[-30px\] {
+    margin-top: -30px;
+  }
+  .mt-\[-38px\] {
+    margin-top: -38px;
+  }
+  .mt-\[-39px\] {
+    margin-top: -39px;
+  }
+  .mt-\[-40px\] {
+    margin-top: -40px;
+  }
+  .mt-\[-50px\] {
+    margin-top: -50px;
+  }
+  .mt-\[30px\] {
+    margin-top: 30px;
   }
   .mt-\[63px\] {
     margin-top: 63px;
@@ -219,17 +243,41 @@
   .h-\[72px\] {
     height: 72px;
   }
+  .h-\[600px\] {
+    height: 600px;
+  }
+  .h-\[660px\] {
+    height: 660px;
+  }
+  .h-\[665px\] {
+    height: 665px;
+  }
+  .h-\[700px\] {
+    height: 700px;
+  }
   .w-\[9px\] {
     width: 9px;
   }
   .w-\[24px\] {
     width: 24px;
   }
+  .w-\[30\%\] {
+    width: 30%;
+  }
   .w-\[72px\] {
     width: 72px;
   }
+  .w-\[80\%\] {
+    width: 80%;
+  }
   .w-\[90\%\] {
     width: 90%;
+  }
+  .w-\[100\%\] {
+    width: 100%;
+  }
+  .w-\[100\] {
+    width: 100;
   }
   .w-\[118px\] {
     width: 118px;
@@ -248,6 +296,9 @@
   }
   .w-\[190px\] {
     width: 190px;
+  }
+  .w-\[246px\] {
+    width: 246px;
   }
   .w-full {
     width: 100%;
@@ -285,6 +336,9 @@
   .gap-2 {
     gap: calc(var(--spacing) * 2);
   }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
   .gap-3 {
     gap: calc(var(--spacing) * 3);
   }
@@ -294,8 +348,14 @@
   .gap-5 {
     gap: calc(var(--spacing) * 5);
   }
+  .gap-25 {
+    gap: calc(var(--spacing) * 25);
+  }
   .rounded {
     border-radius: 0.25rem;
+  }
+  .rounded-\[5p\] {
+    border-radius: 5p;
   }
   .rounded-\[5px\] {
     border-radius: 5px;
@@ -333,6 +393,9 @@
     --tw-border-style: none;
     border-style: none;
   }
+  .border-\[\#23A6F0\] {
+    border-color: #23A6F0;
+  }
   .border-\[\#A9D6FF\] {
     border-color: #A9D6FF;
   }
@@ -344,6 +407,9 @@
   }
   .bg-\[\#23A6F0\] {
     background-color: #23A6F0;
+  }
+  .bg-\[\#252B42\] {
+    background-color: #252B42;
   }
   .bg-\[\#DDDDDD\] {
     background-color: #DDDDDD;
@@ -369,6 +435,9 @@
   .text-center {
     text-align: center;
   }
+  .text-start {
+    text-align: start;
+  }
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
@@ -393,8 +462,14 @@
     --tw-font-weight: var(--font-weight-black);
     font-weight: var(--font-weight-black);
   }
+  .text-\[\#8EC2F2\] {
+    color: #8EC2F2;
+  }
   .text-\[\#23A6F0\] {
     color: #23A6F0;
+  }
+  .text-\[\#737373\] {
+    color: #737373;
   }
   .text-black {
     color: var(--color-black);
