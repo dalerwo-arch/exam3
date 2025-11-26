@@ -10,9 +10,10 @@
 
 @media(max-width:400px) {
     .w {
-        background-image: url(background\ \(1\).png);
+        background-image: url(./imgggggg.png);
         background-repeat: no-repeat;
-        background-size: cover;
+        background-size: 100%;
+        background-position: 100% 50%;
         width: 100%;
         height: auto;
         padding-bottom: 50px;
